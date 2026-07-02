@@ -1,0 +1,314 @@
+{
+  "version": 2,
+  "project": "Jaungauja Flipboard",
+  "rules": {
+    "max_board_cells_per_line": 12,
+    "line1": "destination",
+    "line2": "departure time in HH:MM, simulator right-aligns to last five cells",
+    "line3": "platform number: PLATFORMA N / PLATFORM N",
+    "line4": "status/general announcement",
+    "line5": "always MIND THE GAP and always redrawn",
+    "languages": [
+      "lv",
+      "en"
+    ]
+  },
+  "stations": [
+    {
+      "id": "riga",
+      "lv": "RĪGA",
+      "en": "RIGA"
+    },
+    {
+      "id": "brasa",
+      "lv": "BRASA",
+      "en": "BRASA"
+    },
+    {
+      "id": "dauderi",
+      "lv": "DAUDERI",
+      "en": "DAUDERI"
+    },
+    {
+      "id": "mangali",
+      "lv": "MANGAĻI",
+      "en": "MANGALI"
+    },
+    {
+      "id": "ziemelblazma",
+      "lv": "ZIEMEĻBLĀZMA",
+      "en": "ZIEMELBLAZMA"
+    },
+    {
+      "id": "vecdaugava",
+      "lv": "VECDAUGAVA",
+      "en": "VECDAUGAVA"
+    },
+    {
+      "id": "vecaki",
+      "lv": "VECĀĶI",
+      "en": "VECAKI"
+    },
+    {
+      "id": "kalngale",
+      "lv": "KALNGALE",
+      "en": "KALNGALE"
+    },
+    {
+      "id": "garciems",
+      "lv": "GARCIEMS",
+      "en": "GARCIEMS"
+    },
+    {
+      "id": "garupe",
+      "lv": "GARUPE",
+      "en": "GARUPE"
+    },
+    {
+      "id": "carnikava",
+      "lv": "CARNIKAVA",
+      "en": "CARNIKAVA"
+    },
+    {
+      "id": "gauja",
+      "lv": "GAUJA",
+      "en": "GAUJA"
+    },
+    {
+      "id": "lilaste",
+      "lv": "LILASTE",
+      "en": "LILASTE"
+    },
+    {
+      "id": "incupe",
+      "lv": "INČUPE",
+      "en": "INCUPE"
+    },
+    {
+      "id": "pabazi",
+      "lv": "PABAŽI",
+      "en": "PABAZI"
+    },
+    {
+      "id": "saulkrasti",
+      "lv": "SAULKRASTI",
+      "en": "SAULKRASTI"
+    },
+    {
+      "id": "kisupe",
+      "lv": "ĶĪŠUPE",
+      "en": "KISUPE"
+    },
+    {
+      "id": "skulte",
+      "lv": "SKULTE",
+      "en": "SKULTE"
+    }
+  ],
+  "not_used_as_board_destination": [
+    {
+      "id": "sarkandaugava",
+      "name": "SARKANDAUGAVA",
+      "reason": "13 characters, exceeds 12-cell board line"
+    },
+    {
+      "id": "zvejniekciems",
+      "name": "ZVEJNIEKCIEMS",
+      "reason": "13 characters, exceeds 12-cell board line"
+    }
+  ],
+  "platform_labels": {
+    "lv": {
+      "1": "PLATFORMA 1",
+      "2": "PLATFORMA 2"
+    },
+    "en": {
+      "1": "PLATFORM 1",
+      "2": "PLATFORM 2"
+    }
+  },
+  "announcements": {
+    "on_time": {
+      "lv": "LAIKĀ",
+      "en": "ON TIME"
+    },
+    "safe_trip": {
+      "lv": "DROŠU CEĻU",
+      "en": "SAFE TRIP"
+    },
+    "good_trip": {
+      "lv": "LABU CEĻU",
+      "en": "GOOD TRIP"
+    },
+    "mind_the_gap": {
+      "lv": "MIND THE GAP",
+      "en": "MIND THE GAP"
+    }
+  },
+  "presets": {
+    "lv": [
+      {
+        "id": "lv_01",
+        "line1": "SKULTE",
+        "line2": "16:40",
+        "line3": "PLATFORMA 1",
+        "line4": "LAIKĀ",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_02",
+        "line1": "SAULKRASTI",
+        "line2": "14:25",
+        "line3": "PLATFORMA 2",
+        "line4": "DROŠU CEĻU",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_03",
+        "line1": "CARNIKAVA",
+        "line2": "09:12",
+        "line3": "PLATFORMA 1",
+        "line4": "LABU CEĻU",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_04",
+        "line1": "GAUJA",
+        "line2": "18:05",
+        "line3": "PLATFORMA 2",
+        "line4": "LAIKĀ",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_05",
+        "line1": "RĪGA",
+        "line2": "19:12",
+        "line3": "PLATFORMA 1",
+        "line4": "LAIKĀ",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_06",
+        "line1": "VECĀĶI",
+        "line2": "11:35",
+        "line3": "PLATFORMA 2",
+        "line4": "DROŠU CEĻU",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_07",
+        "line1": "MANGAĻI",
+        "line2": "13:50",
+        "line3": "PLATFORMA 1",
+        "line4": "LAIKĀ",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_08",
+        "line1": "ZIEMEĻBLĀZMA",
+        "line2": "15:08",
+        "line3": "PLATFORMA 2",
+        "line4": "LABU CEĻU",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_09",
+        "line1": "INČUPE",
+        "line2": "10:20",
+        "line3": "PLATFORMA 1",
+        "line4": "LAIKĀ",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "lv_10",
+        "line1": "PABAŽI",
+        "line2": "12:48",
+        "line3": "PLATFORMA 2",
+        "line4": "LAIKĀ",
+        "line5": "MIND THE GAP"
+      }
+    ],
+    "en": [
+      {
+        "id": "en_01",
+        "line1": "SKULTE",
+        "line2": "16:40",
+        "line3": "PLATFORM 1",
+        "line4": "ON TIME",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_02",
+        "line1": "SAULKRASTI",
+        "line2": "14:25",
+        "line3": "PLATFORM 2",
+        "line4": "SAFE TRIP",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_03",
+        "line1": "CARNIKAVA",
+        "line2": "09:12",
+        "line3": "PLATFORM 1",
+        "line4": "GOOD TRIP",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_04",
+        "line1": "GAUJA",
+        "line2": "18:05",
+        "line3": "PLATFORM 2",
+        "line4": "ON TIME",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_05",
+        "line1": "RIGA",
+        "line2": "19:12",
+        "line3": "PLATFORM 1",
+        "line4": "ON TIME",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_06",
+        "line1": "VECAKI",
+        "line2": "11:35",
+        "line3": "PLATFORM 2",
+        "line4": "SAFE TRIP",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_07",
+        "line1": "MANGALI",
+        "line2": "13:50",
+        "line3": "PLATFORM 1",
+        "line4": "ON TIME",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_08",
+        "line1": "ZIEMELBLAZMA",
+        "line2": "15:08",
+        "line3": "PLATFORM 2",
+        "line4": "GOOD TRIP",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_09",
+        "line1": "INCUPE",
+        "line2": "10:20",
+        "line3": "PLATFORM 1",
+        "line4": "ON TIME",
+        "line5": "MIND THE GAP"
+      },
+      {
+        "id": "en_10",
+        "line1": "PABAZI",
+        "line2": "12:48",
+        "line3": "PLATFORM 2",
+        "line4": "ON TIME",
+        "line5": "MIND THE GAP"
+      }
+    ]
+  }
+}

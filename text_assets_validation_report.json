@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "changed": "line3 platform labels",
+  "lv": "PLATFORMA 1 / PLATFORMA 2",
+  "en": "PLATFORM 1 / PLATFORM 2",
+  "max_line_length": 12,
+  "violations": []
+}

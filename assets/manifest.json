@@ -1,0 +1,1179 @@
+{
+  "project": "Jaungauja patched font assets - inverted header",
+  "screen_size_px": [
+    320,
+    240
+  ],
+  "tile_size_px": [
+    24,
+    32
+  ],
+  "font_used_for_base_letters": "Swis721 Cn BT Bold (uploaded by user, not redistributed)",
+  "diacritic_strategy": "Base letters slightly reduced in size; top and bottom accents drawn from the same font where possible (macron, caron, comma) and aligned relative to a fixed baseline.",
+  "board_grid": {
+    "columns": 12,
+    "rows": 5,
+    "tile_w": 24,
+    "tile_h": 32,
+    "gap_x": 2,
+    "gap_y": 5,
+    "origin_x": 4,
+    "origin_y": 55
+  },
+  "characters": {
+    "A": "assets/tiles_24x32/A.png",
+    "Ā": "assets/tiles_24x32/A_macron.png",
+    "B": "assets/tiles_24x32/B.png",
+    "C": "assets/tiles_24x32/C.png",
+    "Č": "assets/tiles_24x32/C_caron.png",
+    "D": "assets/tiles_24x32/D.png",
+    "E": "assets/tiles_24x32/E.png",
+    "Ē": "assets/tiles_24x32/E_macron.png",
+    "F": "assets/tiles_24x32/F.png",
+    "G": "assets/tiles_24x32/G.png",
+    "Ģ": "assets/tiles_24x32/G_cedilla.png",
+    "H": "assets/tiles_24x32/H.png",
+    "I": "assets/tiles_24x32/I.png",
+    "Ī": "assets/tiles_24x32/I_macron.png",
+    "J": "assets/tiles_24x32/J.png",
+    "K": "assets/tiles_24x32/K.png",
+    "Ķ": "assets/tiles_24x32/K_cedilla.png",
+    "L": "assets/tiles_24x32/L.png",
+    "Ļ": "assets/tiles_24x32/L_cedilla.png",
+    "M": "assets/tiles_24x32/M.png",
+    "N": "assets/tiles_24x32/N.png",
+    "Ņ": "assets/tiles_24x32/N_cedilla.png",
+    "O": "assets/tiles_24x32/O.png",
+    "P": "assets/tiles_24x32/P.png",
+    "R": "assets/tiles_24x32/R.png",
+    "S": "assets/tiles_24x32/S.png",
+    "Š": "assets/tiles_24x32/S_caron.png",
+    "T": "assets/tiles_24x32/T.png",
+    "U": "assets/tiles_24x32/U.png",
+    "Ū": "assets/tiles_24x32/U_macron.png",
+    "V": "assets/tiles_24x32/V.png",
+    "Z": "assets/tiles_24x32/Z.png",
+    "Ž": "assets/tiles_24x32/Z_caron.png",
+    "0": "assets/tiles_24x32/0.png",
+    "1": "assets/tiles_24x32/1.png",
+    "2": "assets/tiles_24x32/2.png",
+    "3": "assets/tiles_24x32/3.png",
+    "4": "assets/tiles_24x32/4.png",
+    "5": "assets/tiles_24x32/5.png",
+    "6": "assets/tiles_24x32/6.png",
+    "7": "assets/tiles_24x32/7.png",
+    "8": "assets/tiles_24x32/8.png",
+    "9": "assets/tiles_24x32/9.png",
+    ".": "assets/tiles_24x32/dot.png",
+    ":": "assets/tiles_24x32/colon.png",
+    "-": "assets/tiles_24x32/dash.png",
+    "/": "assets/tiles_24x32/slash.png",
+    " ": "assets/tiles_24x32/space.png",
+    "Y": "assets/tiles_24x32/Y.png",
+    "!": "assets/tiles_24x32/generated_full_charset/U0021.png",
+    "\"": "assets/tiles_24x32/generated_full_charset/U0022.png",
+    "#": "assets/tiles_24x32/generated_full_charset/U0023.png",
+    "$": "assets/tiles_24x32/generated_full_charset/U0024.png",
+    "%": "assets/tiles_24x32/generated_full_charset/U0025.png",
+    "&": "assets/tiles_24x32/generated_full_charset/U0026.png",
+    "'": "assets/tiles_24x32/generated_full_charset/U0027.png",
+    "(": "assets/tiles_24x32/generated_full_charset/U0028.png",
+    ")": "assets/tiles_24x32/generated_full_charset/U0029.png",
+    "*": "assets/tiles_24x32/generated_full_charset/U002A.png",
+    "+": "assets/tiles_24x32/generated_full_charset/U002B.png",
+    ",": "assets/tiles_24x32/generated_full_charset/U002C.png",
+    ";": "assets/tiles_24x32/generated_full_charset/U003B.png",
+    "<": "assets/tiles_24x32/generated_full_charset/U003C.png",
+    "=": "assets/tiles_24x32/generated_full_charset/U003D.png",
+    ">": "assets/tiles_24x32/generated_full_charset/U003E.png",
+    "?": "assets/tiles_24x32/generated_full_charset/U003F.png",
+    "@": "assets/tiles_24x32/generated_full_charset/U0040.png",
+    "Q": "assets/tiles_24x32/generated_full_charset/U0051.png",
+    "W": "assets/tiles_24x32/generated_full_charset/U0057.png",
+    "X": "assets/tiles_24x32/generated_full_charset/U0058.png",
+    "[": "assets/tiles_24x32/generated_full_charset/U005B.png",
+    "\\": "assets/tiles_24x32/generated_full_charset/U005C.png",
+    "]": "assets/tiles_24x32/generated_full_charset/U005D.png",
+    "^": "assets/tiles_24x32/generated_full_charset/U005E.png",
+    "_": "assets/tiles_24x32/generated_full_charset/U005F.png",
+    "`": "assets/tiles_24x32/generated_full_charset/U0060.png",
+    "a": "assets/tiles_24x32/generated_full_charset/U0061.png",
+    "b": "assets/tiles_24x32/generated_full_charset/U0062.png",
+    "c": "assets/tiles_24x32/generated_full_charset/U0063.png",
+    "d": "assets/tiles_24x32/generated_full_charset/U0064.png",
+    "e": "assets/tiles_24x32/generated_full_charset/U0065.png",
+    "f": "assets/tiles_24x32/generated_full_charset/U0066.png",
+    "g": "assets/tiles_24x32/generated_full_charset/U0067.png",
+    "h": "assets/tiles_24x32/generated_full_charset/U0068.png",
+    "i": "assets/tiles_24x32/generated_full_charset/U0069.png",
+    "j": "assets/tiles_24x32/generated_full_charset/U006A.png",
+    "k": "assets/tiles_24x32/generated_full_charset/U006B.png",
+    "l": "assets/tiles_24x32/generated_full_charset/U006C.png",
+    "m": "assets/tiles_24x32/generated_full_charset/U006D.png",
+    "n": "assets/tiles_24x32/generated_full_charset/U006E.png",
+    "o": "assets/tiles_24x32/generated_full_charset/U006F.png",
+    "p": "assets/tiles_24x32/generated_full_charset/U0070.png",
+    "q": "assets/tiles_24x32/generated_full_charset/U0071.png",
+    "r": "assets/tiles_24x32/generated_full_charset/U0072.png",
+    "s": "assets/tiles_24x32/generated_full_charset/U0073.png",
+    "t": "assets/tiles_24x32/generated_full_charset/U0074.png",
+    "u": "assets/tiles_24x32/generated_full_charset/U0075.png",
+    "v": "assets/tiles_24x32/generated_full_charset/U0076.png",
+    "w": "assets/tiles_24x32/generated_full_charset/U0077.png",
+    "x": "assets/tiles_24x32/generated_full_charset/U0078.png",
+    "y": "assets/tiles_24x32/generated_full_charset/U0079.png",
+    "z": "assets/tiles_24x32/generated_full_charset/U007A.png",
+    "{": "assets/tiles_24x32/generated_full_charset/U007B.png",
+    "|": "assets/tiles_24x32/generated_full_charset/U007C.png",
+    "}": "assets/tiles_24x32/generated_full_charset/U007D.png",
+    "~": "assets/tiles_24x32/generated_full_charset/U007E.png",
+    "£": "assets/tiles_24x32/generated_full_charset/U00A3.png",
+    "°": "assets/tiles_24x32/generated_full_charset/U00B0.png",
+    "×": "assets/tiles_24x32/generated_full_charset/U00D7.png",
+    "÷": "assets/tiles_24x32/generated_full_charset/U00F7.png",
+    "ā": "assets/tiles_24x32/generated_full_charset/U0101.png",
+    "č": "assets/tiles_24x32/generated_full_charset/U010D.png",
+    "ē": "assets/tiles_24x32/generated_full_charset/U0113.png",
+    "ģ": "assets/tiles_24x32/generated_full_charset/U0123.png",
+    "ī": "assets/tiles_24x32/generated_full_charset/U012B.png",
+    "ķ": "assets/tiles_24x32/generated_full_charset/U0137.png",
+    "ļ": "assets/tiles_24x32/generated_full_charset/U013C.png",
+    "ņ": "assets/tiles_24x32/generated_full_charset/U0146.png",
+    "š": "assets/tiles_24x32/generated_full_charset/U0161.png",
+    "ū": "assets/tiles_24x32/generated_full_charset/U016B.png",
+    "ž": "assets/tiles_24x32/generated_full_charset/U017E.png",
+    "–": "assets/tiles_24x32/generated_full_charset/U2013.png",
+    "—": "assets/tiles_24x32/generated_full_charset/U2014.png",
+    "€": "assets/tiles_24x32/generated_full_charset/U20AC.png"
+  },
+  "animations": {
+    "per_character": {
+      "A": [
+        "assets/animations_24x32/A/A_frame_00.png",
+        "assets/animations_24x32/A/A_frame_01.png",
+        "assets/animations_24x32/A/A_frame_02.png",
+        "assets/animations_24x32/A/A_frame_03.png",
+        "assets/animations_24x32/A/A_frame_04.png",
+        "assets/animations_24x32/A/A_frame_05.png"
+      ],
+      "Ā": [
+        "assets/animations_24x32/A_macron/A_macron_frame_00.png",
+        "assets/animations_24x32/A_macron/A_macron_frame_01.png",
+        "assets/animations_24x32/A_macron/A_macron_frame_02.png",
+        "assets/animations_24x32/A_macron/A_macron_frame_03.png",
+        "assets/animations_24x32/A_macron/A_macron_frame_04.png",
+        "assets/animations_24x32/A_macron/A_macron_frame_05.png"
+      ],
+      "B": [
+        "assets/animations_24x32/B/B_frame_00.png",
+        "assets/animations_24x32/B/B_frame_01.png",
+        "assets/animations_24x32/B/B_frame_02.png",
+        "assets/animations_24x32/B/B_frame_03.png",
+        "assets/animations_24x32/B/B_frame_04.png",
+        "assets/animations_24x32/B/B_frame_05.png"
+      ],
+      "C": [
+        "assets/animations_24x32/C/C_frame_00.png",
+        "assets/animations_24x32/C/C_frame_01.png",
+        "assets/animations_24x32/C/C_frame_02.png",
+        "assets/animations_24x32/C/C_frame_03.png",
+        "assets/animations_24x32/C/C_frame_04.png",
+        "assets/animations_24x32/C/C_frame_05.png"
+      ],
+      "Č": [
+        "assets/animations_24x32/C_caron/C_caron_frame_00.png",
+        "assets/animations_24x32/C_caron/C_caron_frame_01.png",
+        "assets/animations_24x32/C_caron/C_caron_frame_02.png",
+        "assets/animations_24x32/C_caron/C_caron_frame_03.png",
+        "assets/animations_24x32/C_caron/C_caron_frame_04.png",
+        "assets/animations_24x32/C_caron/C_caron_frame_05.png"
+      ],
+      "D": [
+        "assets/animations_24x32/D/D_frame_00.png",
+        "assets/animations_24x32/D/D_frame_01.png",
+        "assets/animations_24x32/D/D_frame_02.png",
+        "assets/animations_24x32/D/D_frame_03.png",
+        "assets/animations_24x32/D/D_frame_04.png",
+        "assets/animations_24x32/D/D_frame_05.png"
+      ],
+      "E": [
+        "assets/animations_24x32/E/E_frame_00.png",
+        "assets/animations_24x32/E/E_frame_01.png",
+        "assets/animations_24x32/E/E_frame_02.png",
+        "assets/animations_24x32/E/E_frame_03.png",
+        "assets/animations_24x32/E/E_frame_04.png",
+        "assets/animations_24x32/E/E_frame_05.png"
+      ],
+      "Ē": [
+        "assets/animations_24x32/E_macron/E_macron_frame_00.png",
+        "assets/animations_24x32/E_macron/E_macron_frame_01.png",
+        "assets/animations_24x32/E_macron/E_macron_frame_02.png",
+        "assets/animations_24x32/E_macron/E_macron_frame_03.png",
+        "assets/animations_24x32/E_macron/E_macron_frame_04.png",
+        "assets/animations_24x32/E_macron/E_macron_frame_05.png"
+      ],
+      "F": [
+        "assets/animations_24x32/F/F_frame_00.png",
+        "assets/animations_24x32/F/F_frame_01.png",
+        "assets/animations_24x32/F/F_frame_02.png",
+        "assets/animations_24x32/F/F_frame_03.png",
+        "assets/animations_24x32/F/F_frame_04.png",
+        "assets/animations_24x32/F/F_frame_05.png"
+      ],
+      "G": [
+        "assets/animations_24x32/G/G_frame_00.png",
+        "assets/animations_24x32/G/G_frame_01.png",
+        "assets/animations_24x32/G/G_frame_02.png",
+        "assets/animations_24x32/G/G_frame_03.png",
+        "assets/animations_24x32/G/G_frame_04.png",
+        "assets/animations_24x32/G/G_frame_05.png"
+      ],
+      "Ģ": [
+        "assets/animations_24x32/G_cedilla/G_cedilla_frame_00.png",
+        "assets/animations_24x32/G_cedilla/G_cedilla_frame_01.png",
+        "assets/animations_24x32/G_cedilla/G_cedilla_frame_02.png",
+        "assets/animations_24x32/G_cedilla/G_cedilla_frame_03.png",
+        "assets/animations_24x32/G_cedilla/G_cedilla_frame_04.png",
+        "assets/animations_24x32/G_cedilla/G_cedilla_frame_05.png"
+      ],
+      "H": [
+        "assets/animations_24x32/H/H_frame_00.png",
+        "assets/animations_24x32/H/H_frame_01.png",
+        "assets/animations_24x32/H/H_frame_02.png",
+        "assets/animations_24x32/H/H_frame_03.png",
+        "assets/animations_24x32/H/H_frame_04.png",
+        "assets/animations_24x32/H/H_frame_05.png"
+      ],
+      "I": [
+        "assets/animations_24x32/I/I_frame_00.png",
+        "assets/animations_24x32/I/I_frame_01.png",
+        "assets/animations_24x32/I/I_frame_02.png",
+        "assets/animations_24x32/I/I_frame_03.png",
+        "assets/animations_24x32/I/I_frame_04.png",
+        "assets/animations_24x32/I/I_frame_05.png"
+      ],
+      "Ī": [
+        "assets/animations_24x32/I_macron/I_macron_frame_00.png",
+        "assets/animations_24x32/I_macron/I_macron_frame_01.png",
+        "assets/animations_24x32/I_macron/I_macron_frame_02.png",
+        "assets/animations_24x32/I_macron/I_macron_frame_03.png",
+        "assets/animations_24x32/I_macron/I_macron_frame_04.png",
+        "assets/animations_24x32/I_macron/I_macron_frame_05.png"
+      ],
+      "J": [
+        "assets/animations_24x32/J/J_frame_00.png",
+        "assets/animations_24x32/J/J_frame_01.png",
+        "assets/animations_24x32/J/J_frame_02.png",
+        "assets/animations_24x32/J/J_frame_03.png",
+        "assets/animations_24x32/J/J_frame_04.png",
+        "assets/animations_24x32/J/J_frame_05.png"
+      ],
+      "K": [
+        "assets/animations_24x32/K/K_frame_00.png",
+        "assets/animations_24x32/K/K_frame_01.png",
+        "assets/animations_24x32/K/K_frame_02.png",
+        "assets/animations_24x32/K/K_frame_03.png",
+        "assets/animations_24x32/K/K_frame_04.png",
+        "assets/animations_24x32/K/K_frame_05.png"
+      ],
+      "Ķ": [
+        "assets/animations_24x32/K_cedilla/K_cedilla_frame_00.png",
+        "assets/animations_24x32/K_cedilla/K_cedilla_frame_01.png",
+        "assets/animations_24x32/K_cedilla/K_cedilla_frame_02.png",
+        "assets/animations_24x32/K_cedilla/K_cedilla_frame_03.png",
+        "assets/animations_24x32/K_cedilla/K_cedilla_frame_04.png",
+        "assets/animations_24x32/K_cedilla/K_cedilla_frame_05.png"
+      ],
+      "L": [
+        "assets/animations_24x32/L/L_frame_00.png",
+        "assets/animations_24x32/L/L_frame_01.png",
+        "assets/animations_24x32/L/L_frame_02.png",
+        "assets/animations_24x32/L/L_frame_03.png",
+        "assets/animations_24x32/L/L_frame_04.png",
+        "assets/animations_24x32/L/L_frame_05.png"
+      ],
+      "Ļ": [
+        "assets/animations_24x32/L_cedilla/L_cedilla_frame_00.png",
+        "assets/animations_24x32/L_cedilla/L_cedilla_frame_01.png",
+        "assets/animations_24x32/L_cedilla/L_cedilla_frame_02.png",
+        "assets/animations_24x32/L_cedilla/L_cedilla_frame_03.png",
+        "assets/animations_24x32/L_cedilla/L_cedilla_frame_04.png",
+        "assets/animations_24x32/L_cedilla/L_cedilla_frame_05.png"
+      ],
+      "M": [
+        "assets/animations_24x32/M/M_frame_00.png",
+        "assets/animations_24x32/M/M_frame_01.png",
+        "assets/animations_24x32/M/M_frame_02.png",
+        "assets/animations_24x32/M/M_frame_03.png",
+        "assets/animations_24x32/M/M_frame_04.png",
+        "assets/animations_24x32/M/M_frame_05.png"
+      ],
+      "N": [
+        "assets/animations_24x32/N/N_frame_00.png",
+        "assets/animations_24x32/N/N_frame_01.png",
+        "assets/animations_24x32/N/N_frame_02.png",
+        "assets/animations_24x32/N/N_frame_03.png",
+        "assets/animations_24x32/N/N_frame_04.png",
+        "assets/animations_24x32/N/N_frame_05.png"
+      ],
+      "Ņ": [
+        "assets/animations_24x32/N_cedilla/N_cedilla_frame_00.png",
+        "assets/animations_24x32/N_cedilla/N_cedilla_frame_01.png",
+        "assets/animations_24x32/N_cedilla/N_cedilla_frame_02.png",
+        "assets/animations_24x32/N_cedilla/N_cedilla_frame_03.png",
+        "assets/animations_24x32/N_cedilla/N_cedilla_frame_04.png",
+        "assets/animations_24x32/N_cedilla/N_cedilla_frame_05.png"
+      ],
+      "O": [
+        "assets/animations_24x32/O/O_frame_00.png",
+        "assets/animations_24x32/O/O_frame_01.png",
+        "assets/animations_24x32/O/O_frame_02.png",
+        "assets/animations_24x32/O/O_frame_03.png",
+        "assets/animations_24x32/O/O_frame_04.png",
+        "assets/animations_24x32/O/O_frame_05.png"
+      ],
+      "P": [
+        "assets/animations_24x32/P/P_frame_00.png",
+        "assets/animations_24x32/P/P_frame_01.png",
+        "assets/animations_24x32/P/P_frame_02.png",
+        "assets/animations_24x32/P/P_frame_03.png",
+        "assets/animations_24x32/P/P_frame_04.png",
+        "assets/animations_24x32/P/P_frame_05.png"
+      ],
+      "R": [
+        "assets/animations_24x32/R/R_frame_00.png",
+        "assets/animations_24x32/R/R_frame_01.png",
+        "assets/animations_24x32/R/R_frame_02.png",
+        "assets/animations_24x32/R/R_frame_03.png",
+        "assets/animations_24x32/R/R_frame_04.png",
+        "assets/animations_24x32/R/R_frame_05.png"
+      ],
+      "S": [
+        "assets/animations_24x32/S/S_frame_00.png",
+        "assets/animations_24x32/S/S_frame_01.png",
+        "assets/animations_24x32/S/S_frame_02.png",
+        "assets/animations_24x32/S/S_frame_03.png",
+        "assets/animations_24x32/S/S_frame_04.png",
+        "assets/animations_24x32/S/S_frame_05.png"
+      ],
+      "Š": [
+        "assets/animations_24x32/S_caron/S_caron_frame_00.png",
+        "assets/animations_24x32/S_caron/S_caron_frame_01.png",
+        "assets/animations_24x32/S_caron/S_caron_frame_02.png",
+        "assets/animations_24x32/S_caron/S_caron_frame_03.png",
+        "assets/animations_24x32/S_caron/S_caron_frame_04.png",
+        "assets/animations_24x32/S_caron/S_caron_frame_05.png"
+      ],
+      "T": [
+        "assets/animations_24x32/T/T_frame_00.png",
+        "assets/animations_24x32/T/T_frame_01.png",
+        "assets/animations_24x32/T/T_frame_02.png",
+        "assets/animations_24x32/T/T_frame_03.png",
+        "assets/animations_24x32/T/T_frame_04.png",
+        "assets/animations_24x32/T/T_frame_05.png"
+      ],
+      "U": [
+        "assets/animations_24x32/U/U_frame_00.png",
+        "assets/animations_24x32/U/U_frame_01.png",
+        "assets/animations_24x32/U/U_frame_02.png",
+        "assets/animations_24x32/U/U_frame_03.png",
+        "assets/animations_24x32/U/U_frame_04.png",
+        "assets/animations_24x32/U/U_frame_05.png"
+      ],
+      "Ū": [
+        "assets/animations_24x32/U_macron/U_macron_frame_00.png",
+        "assets/animations_24x32/U_macron/U_macron_frame_01.png",
+        "assets/animations_24x32/U_macron/U_macron_frame_02.png",
+        "assets/animations_24x32/U_macron/U_macron_frame_03.png",
+        "assets/animations_24x32/U_macron/U_macron_frame_04.png",
+        "assets/animations_24x32/U_macron/U_macron_frame_05.png"
+      ],
+      "V": [
+        "assets/animations_24x32/V/V_frame_00.png",
+        "assets/animations_24x32/V/V_frame_01.png",
+        "assets/animations_24x32/V/V_frame_02.png",
+        "assets/animations_24x32/V/V_frame_03.png",
+        "assets/animations_24x32/V/V_frame_04.png",
+        "assets/animations_24x32/V/V_frame_05.png"
+      ],
+      "Z": [
+        "assets/animations_24x32/Z/Z_frame_00.png",
+        "assets/animations_24x32/Z/Z_frame_01.png",
+        "assets/animations_24x32/Z/Z_frame_02.png",
+        "assets/animations_24x32/Z/Z_frame_03.png",
+        "assets/animations_24x32/Z/Z_frame_04.png",
+        "assets/animations_24x32/Z/Z_frame_05.png"
+      ],
+      "Ž": [
+        "assets/animations_24x32/Z_caron/Z_caron_frame_00.png",
+        "assets/animations_24x32/Z_caron/Z_caron_frame_01.png",
+        "assets/animations_24x32/Z_caron/Z_caron_frame_02.png",
+        "assets/animations_24x32/Z_caron/Z_caron_frame_03.png",
+        "assets/animations_24x32/Z_caron/Z_caron_frame_04.png",
+        "assets/animations_24x32/Z_caron/Z_caron_frame_05.png"
+      ],
+      "0": [
+        "assets/animations_24x32/0/0_frame_00.png",
+        "assets/animations_24x32/0/0_frame_01.png",
+        "assets/animations_24x32/0/0_frame_02.png",
+        "assets/animations_24x32/0/0_frame_03.png",
+        "assets/animations_24x32/0/0_frame_04.png",
+        "assets/animations_24x32/0/0_frame_05.png"
+      ],
+      "1": [
+        "assets/animations_24x32/1/1_frame_00.png",
+        "assets/animations_24x32/1/1_frame_01.png",
+        "assets/animations_24x32/1/1_frame_02.png",
+        "assets/animations_24x32/1/1_frame_03.png",
+        "assets/animations_24x32/1/1_frame_04.png",
+        "assets/animations_24x32/1/1_frame_05.png"
+      ],
+      "2": [
+        "assets/animations_24x32/2/2_frame_00.png",
+        "assets/animations_24x32/2/2_frame_01.png",
+        "assets/animations_24x32/2/2_frame_02.png",
+        "assets/animations_24x32/2/2_frame_03.png",
+        "assets/animations_24x32/2/2_frame_04.png",
+        "assets/animations_24x32/2/2_frame_05.png"
+      ],
+      "3": [
+        "assets/animations_24x32/3/3_frame_00.png",
+        "assets/animations_24x32/3/3_frame_01.png",
+        "assets/animations_24x32/3/3_frame_02.png",
+        "assets/animations_24x32/3/3_frame_03.png",
+        "assets/animations_24x32/3/3_frame_04.png",
+        "assets/animations_24x32/3/3_frame_05.png"
+      ],
+      "4": [
+        "assets/animations_24x32/4/4_frame_00.png",
+        "assets/animations_24x32/4/4_frame_01.png",
+        "assets/animations_24x32/4/4_frame_02.png",
+        "assets/animations_24x32/4/4_frame_03.png",
+        "assets/animations_24x32/4/4_frame_04.png",
+        "assets/animations_24x32/4/4_frame_05.png"
+      ],
+      "5": [
+        "assets/animations_24x32/5/5_frame_00.png",
+        "assets/animations_24x32/5/5_frame_01.png",
+        "assets/animations_24x32/5/5_frame_02.png",
+        "assets/animations_24x32/5/5_frame_03.png",
+        "assets/animations_24x32/5/5_frame_04.png",
+        "assets/animations_24x32/5/5_frame_05.png"
+      ],
+      "6": [
+        "assets/animations_24x32/6/6_frame_00.png",
+        "assets/animations_24x32/6/6_frame_01.png",
+        "assets/animations_24x32/6/6_frame_02.png",
+        "assets/animations_24x32/6/6_frame_03.png",
+        "assets/animations_24x32/6/6_frame_04.png",
+        "assets/animations_24x32/6/6_frame_05.png"
+      ],
+      "7": [
+        "assets/animations_24x32/7/7_frame_00.png",
+        "assets/animations_24x32/7/7_frame_01.png",
+        "assets/animations_24x32/7/7_frame_02.png",
+        "assets/animations_24x32/7/7_frame_03.png",
+        "assets/animations_24x32/7/7_frame_04.png",
+        "assets/animations_24x32/7/7_frame_05.png"
+      ],
+      "8": [
+        "assets/animations_24x32/8/8_frame_00.png",
+        "assets/animations_24x32/8/8_frame_01.png",
+        "assets/animations_24x32/8/8_frame_02.png",
+        "assets/animations_24x32/8/8_frame_03.png",
+        "assets/animations_24x32/8/8_frame_04.png",
+        "assets/animations_24x32/8/8_frame_05.png"
+      ],
+      "9": [
+        "assets/animations_24x32/9/9_frame_00.png",
+        "assets/animations_24x32/9/9_frame_01.png",
+        "assets/animations_24x32/9/9_frame_02.png",
+        "assets/animations_24x32/9/9_frame_03.png",
+        "assets/animations_24x32/9/9_frame_04.png",
+        "assets/animations_24x32/9/9_frame_05.png"
+      ],
+      ".": [
+        "assets/animations_24x32/dot/dot_frame_00.png",
+        "assets/animations_24x32/dot/dot_frame_01.png",
+        "assets/animations_24x32/dot/dot_frame_02.png",
+        "assets/animations_24x32/dot/dot_frame_03.png",
+        "assets/animations_24x32/dot/dot_frame_04.png",
+        "assets/animations_24x32/dot/dot_frame_05.png"
+      ],
+      ":": [
+        "assets/animations_24x32/colon/colon_frame_00.png",
+        "assets/animations_24x32/colon/colon_frame_01.png",
+        "assets/animations_24x32/colon/colon_frame_02.png",
+        "assets/animations_24x32/colon/colon_frame_03.png",
+        "assets/animations_24x32/colon/colon_frame_04.png",
+        "assets/animations_24x32/colon/colon_frame_05.png"
+      ],
+      "-": [
+        "assets/animations_24x32/dash/dash_frame_00.png",
+        "assets/animations_24x32/dash/dash_frame_01.png",
+        "assets/animations_24x32/dash/dash_frame_02.png",
+        "assets/animations_24x32/dash/dash_frame_03.png",
+        "assets/animations_24x32/dash/dash_frame_04.png",
+        "assets/animations_24x32/dash/dash_frame_05.png"
+      ],
+      "/": [
+        "assets/animations_24x32/slash/slash_frame_00.png",
+        "assets/animations_24x32/slash/slash_frame_01.png",
+        "assets/animations_24x32/slash/slash_frame_02.png",
+        "assets/animations_24x32/slash/slash_frame_03.png",
+        "assets/animations_24x32/slash/slash_frame_04.png",
+        "assets/animations_24x32/slash/slash_frame_05.png"
+      ],
+      " ": [
+        "assets/animations_24x32/space/space_frame_00.png",
+        "assets/animations_24x32/space/space_frame_01.png",
+        "assets/animations_24x32/space/space_frame_02.png",
+        "assets/animations_24x32/space/space_frame_03.png",
+        "assets/animations_24x32/space/space_frame_04.png",
+        "assets/animations_24x32/space/space_frame_05.png"
+      ],
+      "Y": [
+        "assets/animations_24x32/A/Y_00.png",
+        "assets/animations_24x32/A/Y_01.png",
+        "assets/animations_24x32/A/Y_02.png",
+        "assets/animations_24x32/A/Y_03.png",
+        "assets/animations_24x32/A/Y_04.png",
+        "assets/animations_24x32/A/Y_05.png"
+      ],
+      "!": [
+        "assets/animations_24x32/generated_full_charset/U0021_00.png",
+        "assets/animations_24x32/generated_full_charset/U0021_01.png",
+        "assets/animations_24x32/generated_full_charset/U0021_02.png",
+        "assets/animations_24x32/generated_full_charset/U0021_03.png",
+        "assets/animations_24x32/generated_full_charset/U0021_04.png",
+        "assets/animations_24x32/generated_full_charset/U0021_05.png"
+      ],
+      "\"": [
+        "assets/animations_24x32/generated_full_charset/U0022_00.png",
+        "assets/animations_24x32/generated_full_charset/U0022_01.png",
+        "assets/animations_24x32/generated_full_charset/U0022_02.png",
+        "assets/animations_24x32/generated_full_charset/U0022_03.png",
+        "assets/animations_24x32/generated_full_charset/U0022_04.png",
+        "assets/animations_24x32/generated_full_charset/U0022_05.png"
+      ],
+      "#": [
+        "assets/animations_24x32/generated_full_charset/U0023_00.png",
+        "assets/animations_24x32/generated_full_charset/U0023_01.png",
+        "assets/animations_24x32/generated_full_charset/U0023_02.png",
+        "assets/animations_24x32/generated_full_charset/U0023_03.png",
+        "assets/animations_24x32/generated_full_charset/U0023_04.png",
+        "assets/animations_24x32/generated_full_charset/U0023_05.png"
+      ],
+      "$": [
+        "assets/animations_24x32/generated_full_charset/U0024_00.png",
+        "assets/animations_24x32/generated_full_charset/U0024_01.png",
+        "assets/animations_24x32/generated_full_charset/U0024_02.png",
+        "assets/animations_24x32/generated_full_charset/U0024_03.png",
+        "assets/animations_24x32/generated_full_charset/U0024_04.png",
+        "assets/animations_24x32/generated_full_charset/U0024_05.png"
+      ],
+      "%": [
+        "assets/animations_24x32/generated_full_charset/U0025_00.png",
+        "assets/animations_24x32/generated_full_charset/U0025_01.png",
+        "assets/animations_24x32/generated_full_charset/U0025_02.png",
+        "assets/animations_24x32/generated_full_charset/U0025_03.png",
+        "assets/animations_24x32/generated_full_charset/U0025_04.png",
+        "assets/animations_24x32/generated_full_charset/U0025_05.png"
+      ],
+      "&": [
+        "assets/animations_24x32/generated_full_charset/U0026_00.png",
+        "assets/animations_24x32/generated_full_charset/U0026_01.png",
+        "assets/animations_24x32/generated_full_charset/U0026_02.png",
+        "assets/animations_24x32/generated_full_charset/U0026_03.png",
+        "assets/animations_24x32/generated_full_charset/U0026_04.png",
+        "assets/animations_24x32/generated_full_charset/U0026_05.png"
+      ],
+      "'": [
+        "assets/animations_24x32/generated_full_charset/U0027_00.png",
+        "assets/animations_24x32/generated_full_charset/U0027_01.png",
+        "assets/animations_24x32/generated_full_charset/U0027_02.png",
+        "assets/animations_24x32/generated_full_charset/U0027_03.png",
+        "assets/animations_24x32/generated_full_charset/U0027_04.png",
+        "assets/animations_24x32/generated_full_charset/U0027_05.png"
+      ],
+      "(": [
+        "assets/animations_24x32/generated_full_charset/U0028_00.png",
+        "assets/animations_24x32/generated_full_charset/U0028_01.png",
+        "assets/animations_24x32/generated_full_charset/U0028_02.png",
+        "assets/animations_24x32/generated_full_charset/U0028_03.png",
+        "assets/animations_24x32/generated_full_charset/U0028_04.png",
+        "assets/animations_24x32/generated_full_charset/U0028_05.png"
+      ],
+      ")": [
+        "assets/animations_24x32/generated_full_charset/U0029_00.png",
+        "assets/animations_24x32/generated_full_charset/U0029_01.png",
+        "assets/animations_24x32/generated_full_charset/U0029_02.png",
+        "assets/animations_24x32/generated_full_charset/U0029_03.png",
+        "assets/animations_24x32/generated_full_charset/U0029_04.png",
+        "assets/animations_24x32/generated_full_charset/U0029_05.png"
+      ],
+      "*": [
+        "assets/animations_24x32/generated_full_charset/U002A_00.png",
+        "assets/animations_24x32/generated_full_charset/U002A_01.png",
+        "assets/animations_24x32/generated_full_charset/U002A_02.png",
+        "assets/animations_24x32/generated_full_charset/U002A_03.png",
+        "assets/animations_24x32/generated_full_charset/U002A_04.png",
+        "assets/animations_24x32/generated_full_charset/U002A_05.png"
+      ],
+      "+": [
+        "assets/animations_24x32/generated_full_charset/U002B_00.png",
+        "assets/animations_24x32/generated_full_charset/U002B_01.png",
+        "assets/animations_24x32/generated_full_charset/U002B_02.png",
+        "assets/animations_24x32/generated_full_charset/U002B_03.png",
+        "assets/animations_24x32/generated_full_charset/U002B_04.png",
+        "assets/animations_24x32/generated_full_charset/U002B_05.png"
+      ],
+      ",": [
+        "assets/animations_24x32/generated_full_charset/U002C_00.png",
+        "assets/animations_24x32/generated_full_charset/U002C_01.png",
+        "assets/animations_24x32/generated_full_charset/U002C_02.png",
+        "assets/animations_24x32/generated_full_charset/U002C_03.png",
+        "assets/animations_24x32/generated_full_charset/U002C_04.png",
+        "assets/animations_24x32/generated_full_charset/U002C_05.png"
+      ],
+      ";": [
+        "assets/animations_24x32/generated_full_charset/U003B_00.png",
+        "assets/animations_24x32/generated_full_charset/U003B_01.png",
+        "assets/animations_24x32/generated_full_charset/U003B_02.png",
+        "assets/animations_24x32/generated_full_charset/U003B_03.png",
+        "assets/animations_24x32/generated_full_charset/U003B_04.png",
+        "assets/animations_24x32/generated_full_charset/U003B_05.png"
+      ],
+      "<": [
+        "assets/animations_24x32/generated_full_charset/U003C_00.png",
+        "assets/animations_24x32/generated_full_charset/U003C_01.png",
+        "assets/animations_24x32/generated_full_charset/U003C_02.png",
+        "assets/animations_24x32/generated_full_charset/U003C_03.png",
+        "assets/animations_24x32/generated_full_charset/U003C_04.png",
+        "assets/animations_24x32/generated_full_charset/U003C_05.png"
+      ],
+      "=": [
+        "assets/animations_24x32/generated_full_charset/U003D_00.png",
+        "assets/animations_24x32/generated_full_charset/U003D_01.png",
+        "assets/animations_24x32/generated_full_charset/U003D_02.png",
+        "assets/animations_24x32/generated_full_charset/U003D_03.png",
+        "assets/animations_24x32/generated_full_charset/U003D_04.png",
+        "assets/animations_24x32/generated_full_charset/U003D_05.png"
+      ],
+      ">": [
+        "assets/animations_24x32/generated_full_charset/U003E_00.png",
+        "assets/animations_24x32/generated_full_charset/U003E_01.png",
+        "assets/animations_24x32/generated_full_charset/U003E_02.png",
+        "assets/animations_24x32/generated_full_charset/U003E_03.png",
+        "assets/animations_24x32/generated_full_charset/U003E_04.png",
+        "assets/animations_24x32/generated_full_charset/U003E_05.png"
+      ],
+      "?": [
+        "assets/animations_24x32/generated_full_charset/U003F_00.png",
+        "assets/animations_24x32/generated_full_charset/U003F_01.png",
+        "assets/animations_24x32/generated_full_charset/U003F_02.png",
+        "assets/animations_24x32/generated_full_charset/U003F_03.png",
+        "assets/animations_24x32/generated_full_charset/U003F_04.png",
+        "assets/animations_24x32/generated_full_charset/U003F_05.png"
+      ],
+      "@": [
+        "assets/animations_24x32/generated_full_charset/U0040_00.png",
+        "assets/animations_24x32/generated_full_charset/U0040_01.png",
+        "assets/animations_24x32/generated_full_charset/U0040_02.png",
+        "assets/animations_24x32/generated_full_charset/U0040_03.png",
+        "assets/animations_24x32/generated_full_charset/U0040_04.png",
+        "assets/animations_24x32/generated_full_charset/U0040_05.png"
+      ],
+      "Q": [
+        "assets/animations_24x32/generated_full_charset/U0051_00.png",
+        "assets/animations_24x32/generated_full_charset/U0051_01.png",
+        "assets/animations_24x32/generated_full_charset/U0051_02.png",
+        "assets/animations_24x32/generated_full_charset/U0051_03.png",
+        "assets/animations_24x32/generated_full_charset/U0051_04.png",
+        "assets/animations_24x32/generated_full_charset/U0051_05.png"
+      ],
+      "W": [
+        "assets/animations_24x32/generated_full_charset/U0057_00.png",
+        "assets/animations_24x32/generated_full_charset/U0057_01.png",
+        "assets/animations_24x32/generated_full_charset/U0057_02.png",
+        "assets/animations_24x32/generated_full_charset/U0057_03.png",
+        "assets/animations_24x32/generated_full_charset/U0057_04.png",
+        "assets/animations_24x32/generated_full_charset/U0057_05.png"
+      ],
+      "X": [
+        "assets/animations_24x32/generated_full_charset/U0058_00.png",
+        "assets/animations_24x32/generated_full_charset/U0058_01.png",
+        "assets/animations_24x32/generated_full_charset/U0058_02.png",
+        "assets/animations_24x32/generated_full_charset/U0058_03.png",
+        "assets/animations_24x32/generated_full_charset/U0058_04.png",
+        "assets/animations_24x32/generated_full_charset/U0058_05.png"
+      ],
+      "[": [
+        "assets/animations_24x32/generated_full_charset/U005B_00.png",
+        "assets/animations_24x32/generated_full_charset/U005B_01.png",
+        "assets/animations_24x32/generated_full_charset/U005B_02.png",
+        "assets/animations_24x32/generated_full_charset/U005B_03.png",
+        "assets/animations_24x32/generated_full_charset/U005B_04.png",
+        "assets/animations_24x32/generated_full_charset/U005B_05.png"
+      ],
+      "\\": [
+        "assets/animations_24x32/generated_full_charset/U005C_00.png",
+        "assets/animations_24x32/generated_full_charset/U005C_01.png",
+        "assets/animations_24x32/generated_full_charset/U005C_02.png",
+        "assets/animations_24x32/generated_full_charset/U005C_03.png",
+        "assets/animations_24x32/generated_full_charset/U005C_04.png",
+        "assets/animations_24x32/generated_full_charset/U005C_05.png"
+      ],
+      "]": [
+        "assets/animations_24x32/generated_full_charset/U005D_00.png",
+        "assets/animations_24x32/generated_full_charset/U005D_01.png",
+        "assets/animations_24x32/generated_full_charset/U005D_02.png",
+        "assets/animations_24x32/generated_full_charset/U005D_03.png",
+        "assets/animations_24x32/generated_full_charset/U005D_04.png",
+        "assets/animations_24x32/generated_full_charset/U005D_05.png"
+      ],
+      "^": [
+        "assets/animations_24x32/generated_full_charset/U005E_00.png",
+        "assets/animations_24x32/generated_full_charset/U005E_01.png",
+        "assets/animations_24x32/generated_full_charset/U005E_02.png",
+        "assets/animations_24x32/generated_full_charset/U005E_03.png",
+        "assets/animations_24x32/generated_full_charset/U005E_04.png",
+        "assets/animations_24x32/generated_full_charset/U005E_05.png"
+      ],
+      "_": [
+        "assets/animations_24x32/generated_full_charset/U005F_00.png",
+        "assets/animations_24x32/generated_full_charset/U005F_01.png",
+        "assets/animations_24x32/generated_full_charset/U005F_02.png",
+        "assets/animations_24x32/generated_full_charset/U005F_03.png",
+        "assets/animations_24x32/generated_full_charset/U005F_04.png",
+        "assets/animations_24x32/generated_full_charset/U005F_05.png"
+      ],
+      "`": [
+        "assets/animations_24x32/generated_full_charset/U0060_00.png",
+        "assets/animations_24x32/generated_full_charset/U0060_01.png",
+        "assets/animations_24x32/generated_full_charset/U0060_02.png",
+        "assets/animations_24x32/generated_full_charset/U0060_03.png",
+        "assets/animations_24x32/generated_full_charset/U0060_04.png",
+        "assets/animations_24x32/generated_full_charset/U0060_05.png"
+      ],
+      "a": [
+        "assets/animations_24x32/generated_full_charset/U0061_00.png",
+        "assets/animations_24x32/generated_full_charset/U0061_01.png",
+        "assets/animations_24x32/generated_full_charset/U0061_02.png",
+        "assets/animations_24x32/generated_full_charset/U0061_03.png",
+        "assets/animations_24x32/generated_full_charset/U0061_04.png",
+        "assets/animations_24x32/generated_full_charset/U0061_05.png"
+      ],
+      "b": [
+        "assets/animations_24x32/generated_full_charset/U0062_00.png",
+        "assets/animations_24x32/generated_full_charset/U0062_01.png",
+        "assets/animations_24x32/generated_full_charset/U0062_02.png",
+        "assets/animations_24x32/generated_full_charset/U0062_03.png",
+        "assets/animations_24x32/generated_full_charset/U0062_04.png",
+        "assets/animations_24x32/generated_full_charset/U0062_05.png"
+      ],
+      "c": [
+        "assets/animations_24x32/generated_full_charset/U0063_00.png",
+        "assets/animations_24x32/generated_full_charset/U0063_01.png",
+        "assets/animations_24x32/generated_full_charset/U0063_02.png",
+        "assets/animations_24x32/generated_full_charset/U0063_03.png",
+        "assets/animations_24x32/generated_full_charset/U0063_04.png",
+        "assets/animations_24x32/generated_full_charset/U0063_05.png"
+      ],
+      "d": [
+        "assets/animations_24x32/generated_full_charset/U0064_00.png",
+        "assets/animations_24x32/generated_full_charset/U0064_01.png",
+        "assets/animations_24x32/generated_full_charset/U0064_02.png",
+        "assets/animations_24x32/generated_full_charset/U0064_03.png",
+        "assets/animations_24x32/generated_full_charset/U0064_04.png",
+        "assets/animations_24x32/generated_full_charset/U0064_05.png"
+      ],
+      "e": [
+        "assets/animations_24x32/generated_full_charset/U0065_00.png",
+        "assets/animations_24x32/generated_full_charset/U0065_01.png",
+        "assets/animations_24x32/generated_full_charset/U0065_02.png",
+        "assets/animations_24x32/generated_full_charset/U0065_03.png",
+        "assets/animations_24x32/generated_full_charset/U0065_04.png",
+        "assets/animations_24x32/generated_full_charset/U0065_05.png"
+      ],
+      "f": [
+        "assets/animations_24x32/generated_full_charset/U0066_00.png",
+        "assets/animations_24x32/generated_full_charset/U0066_01.png",
+        "assets/animations_24x32/generated_full_charset/U0066_02.png",
+        "assets/animations_24x32/generated_full_charset/U0066_03.png",
+        "assets/animations_24x32/generated_full_charset/U0066_04.png",
+        "assets/animations_24x32/generated_full_charset/U0066_05.png"
+      ],
+      "g": [
+        "assets/animations_24x32/generated_full_charset/U0067_00.png",
+        "assets/animations_24x32/generated_full_charset/U0067_01.png",
+        "assets/animations_24x32/generated_full_charset/U0067_02.png",
+        "assets/animations_24x32/generated_full_charset/U0067_03.png",
+        "assets/animations_24x32/generated_full_charset/U0067_04.png",
+        "assets/animations_24x32/generated_full_charset/U0067_05.png"
+      ],
+      "h": [
+        "assets/animations_24x32/generated_full_charset/U0068_00.png",
+        "assets/animations_24x32/generated_full_charset/U0068_01.png",
+        "assets/animations_24x32/generated_full_charset/U0068_02.png",
+        "assets/animations_24x32/generated_full_charset/U0068_03.png",
+        "assets/animations_24x32/generated_full_charset/U0068_04.png",
+        "assets/animations_24x32/generated_full_charset/U0068_05.png"
+      ],
+      "i": [
+        "assets/animations_24x32/generated_full_charset/U0069_00.png",
+        "assets/animations_24x32/generated_full_charset/U0069_01.png",
+        "assets/animations_24x32/generated_full_charset/U0069_02.png",
+        "assets/animations_24x32/generated_full_charset/U0069_03.png",
+        "assets/animations_24x32/generated_full_charset/U0069_04.png",
+        "assets/animations_24x32/generated_full_charset/U0069_05.png"
+      ],
+      "j": [
+        "assets/animations_24x32/generated_full_charset/U006A_00.png",
+        "assets/animations_24x32/generated_full_charset/U006A_01.png",
+        "assets/animations_24x32/generated_full_charset/U006A_02.png",
+        "assets/animations_24x32/generated_full_charset/U006A_03.png",
+        "assets/animations_24x32/generated_full_charset/U006A_04.png",
+        "assets/animations_24x32/generated_full_charset/U006A_05.png"
+      ],
+      "k": [
+        "assets/animations_24x32/generated_full_charset/U006B_00.png",
+        "assets/animations_24x32/generated_full_charset/U006B_01.png",
+        "assets/animations_24x32/generated_full_charset/U006B_02.png",
+        "assets/animations_24x32/generated_full_charset/U006B_03.png",
+        "assets/animations_24x32/generated_full_charset/U006B_04.png",
+        "assets/animations_24x32/generated_full_charset/U006B_05.png"
+      ],
+      "l": [
+        "assets/animations_24x32/generated_full_charset/U006C_00.png",
+        "assets/animations_24x32/generated_full_charset/U006C_01.png",
+        "assets/animations_24x32/generated_full_charset/U006C_02.png",
+        "assets/animations_24x32/generated_full_charset/U006C_03.png",
+        "assets/animations_24x32/generated_full_charset/U006C_04.png",
+        "assets/animations_24x32/generated_full_charset/U006C_05.png"
+      ],
+      "m": [
+        "assets/animations_24x32/generated_full_charset/U006D_00.png",
+        "assets/animations_24x32/generated_full_charset/U006D_01.png",
+        "assets/animations_24x32/generated_full_charset/U006D_02.png",
+        "assets/animations_24x32/generated_full_charset/U006D_03.png",
+        "assets/animations_24x32/generated_full_charset/U006D_04.png",
+        "assets/animations_24x32/generated_full_charset/U006D_05.png"
+      ],
+      "n": [
+        "assets/animations_24x32/generated_full_charset/U006E_00.png",
+        "assets/animations_24x32/generated_full_charset/U006E_01.png",
+        "assets/animations_24x32/generated_full_charset/U006E_02.png",
+        "assets/animations_24x32/generated_full_charset/U006E_03.png",
+        "assets/animations_24x32/generated_full_charset/U006E_04.png",
+        "assets/animations_24x32/generated_full_charset/U006E_05.png"
+      ],
+      "o": [
+        "assets/animations_24x32/generated_full_charset/U006F_00.png",
+        "assets/animations_24x32/generated_full_charset/U006F_01.png",
+        "assets/animations_24x32/generated_full_charset/U006F_02.png",
+        "assets/animations_24x32/generated_full_charset/U006F_03.png",
+        "assets/animations_24x32/generated_full_charset/U006F_04.png",
+        "assets/animations_24x32/generated_full_charset/U006F_05.png"
+      ],
+      "p": [
+        "assets/animations_24x32/generated_full_charset/U0070_00.png",
+        "assets/animations_24x32/generated_full_charset/U0070_01.png",
+        "assets/animations_24x32/generated_full_charset/U0070_02.png",
+        "assets/animations_24x32/generated_full_charset/U0070_03.png",
+        "assets/animations_24x32/generated_full_charset/U0070_04.png",
+        "assets/animations_24x32/generated_full_charset/U0070_05.png"
+      ],
+      "q": [
+        "assets/animations_24x32/generated_full_charset/U0071_00.png",
+        "assets/animations_24x32/generated_full_charset/U0071_01.png",
+        "assets/animations_24x32/generated_full_charset/U0071_02.png",
+        "assets/animations_24x32/generated_full_charset/U0071_03.png",
+        "assets/animations_24x32/generated_full_charset/U0071_04.png",
+        "assets/animations_24x32/generated_full_charset/U0071_05.png"
+      ],
+      "r": [
+        "assets/animations_24x32/generated_full_charset/U0072_00.png",
+        "assets/animations_24x32/generated_full_charset/U0072_01.png",
+        "assets/animations_24x32/generated_full_charset/U0072_02.png",
+        "assets/animations_24x32/generated_full_charset/U0072_03.png",
+        "assets/animations_24x32/generated_full_charset/U0072_04.png",
+        "assets/animations_24x32/generated_full_charset/U0072_05.png"
+      ],
+      "s": [
+        "assets/animations_24x32/generated_full_charset/U0073_00.png",
+        "assets/animations_24x32/generated_full_charset/U0073_01.png",
+        "assets/animations_24x32/generated_full_charset/U0073_02.png",
+        "assets/animations_24x32/generated_full_charset/U0073_03.png",
+        "assets/animations_24x32/generated_full_charset/U0073_04.png",
+        "assets/animations_24x32/generated_full_charset/U0073_05.png"
+      ],
+      "t": [
+        "assets/animations_24x32/generated_full_charset/U0074_00.png",
+        "assets/animations_24x32/generated_full_charset/U0074_01.png",
+        "assets/animations_24x32/generated_full_charset/U0074_02.png",
+        "assets/animations_24x32/generated_full_charset/U0074_03.png",
+        "assets/animations_24x32/generated_full_charset/U0074_04.png",
+        "assets/animations_24x32/generated_full_charset/U0074_05.png"
+      ],
+      "u": [
+        "assets/animations_24x32/generated_full_charset/U0075_00.png",
+        "assets/animations_24x32/generated_full_charset/U0075_01.png",
+        "assets/animations_24x32/generated_full_charset/U0075_02.png",
+        "assets/animations_24x32/generated_full_charset/U0075_03.png",
+        "assets/animations_24x32/generated_full_charset/U0075_04.png",
+        "assets/animations_24x32/generated_full_charset/U0075_05.png"
+      ],
+      "v": [
+        "assets/animations_24x32/generated_full_charset/U0076_00.png",
+        "assets/animations_24x32/generated_full_charset/U0076_01.png",
+        "assets/animations_24x32/generated_full_charset/U0076_02.png",
+        "assets/animations_24x32/generated_full_charset/U0076_03.png",
+        "assets/animations_24x32/generated_full_charset/U0076_04.png",
+        "assets/animations_24x32/generated_full_charset/U0076_05.png"
+      ],
+      "w": [
+        "assets/animations_24x32/generated_full_charset/U0077_00.png",
+        "assets/animations_24x32/generated_full_charset/U0077_01.png",
+        "assets/animations_24x32/generated_full_charset/U0077_02.png",
+        "assets/animations_24x32/generated_full_charset/U0077_03.png",
+        "assets/animations_24x32/generated_full_charset/U0077_04.png",
+        "assets/animations_24x32/generated_full_charset/U0077_05.png"
+      ],
+      "x": [
+        "assets/animations_24x32/generated_full_charset/U0078_00.png",
+        "assets/animations_24x32/generated_full_charset/U0078_01.png",
+        "assets/animations_24x32/generated_full_charset/U0078_02.png",
+        "assets/animations_24x32/generated_full_charset/U0078_03.png",
+        "assets/animations_24x32/generated_full_charset/U0078_04.png",
+        "assets/animations_24x32/generated_full_charset/U0078_05.png"
+      ],
+      "y": [
+        "assets/animations_24x32/generated_full_charset/U0079_00.png",
+        "assets/animations_24x32/generated_full_charset/U0079_01.png",
+        "assets/animations_24x32/generated_full_charset/U0079_02.png",
+        "assets/animations_24x32/generated_full_charset/U0079_03.png",
+        "assets/animations_24x32/generated_full_charset/U0079_04.png",
+        "assets/animations_24x32/generated_full_charset/U0079_05.png"
+      ],
+      "z": [
+        "assets/animations_24x32/generated_full_charset/U007A_00.png",
+        "assets/animations_24x32/generated_full_charset/U007A_01.png",
+        "assets/animations_24x32/generated_full_charset/U007A_02.png",
+        "assets/animations_24x32/generated_full_charset/U007A_03.png",
+        "assets/animations_24x32/generated_full_charset/U007A_04.png",
+        "assets/animations_24x32/generated_full_charset/U007A_05.png"
+      ],
+      "{": [
+        "assets/animations_24x32/generated_full_charset/U007B_00.png",
+        "assets/animations_24x32/generated_full_charset/U007B_01.png",
+        "assets/animations_24x32/generated_full_charset/U007B_02.png",
+        "assets/animations_24x32/generated_full_charset/U007B_03.png",
+        "assets/animations_24x32/generated_full_charset/U007B_04.png",
+        "assets/animations_24x32/generated_full_charset/U007B_05.png"
+      ],
+      "|": [
+        "assets/animations_24x32/generated_full_charset/U007C_00.png",
+        "assets/animations_24x32/generated_full_charset/U007C_01.png",
+        "assets/animations_24x32/generated_full_charset/U007C_02.png",
+        "assets/animations_24x32/generated_full_charset/U007C_03.png",
+        "assets/animations_24x32/generated_full_charset/U007C_04.png",
+        "assets/animations_24x32/generated_full_charset/U007C_05.png"
+      ],
+      "}": [
+        "assets/animations_24x32/generated_full_charset/U007D_00.png",
+        "assets/animations_24x32/generated_full_charset/U007D_01.png",
+        "assets/animations_24x32/generated_full_charset/U007D_02.png",
+        "assets/animations_24x32/generated_full_charset/U007D_03.png",
+        "assets/animations_24x32/generated_full_charset/U007D_04.png",
+        "assets/animations_24x32/generated_full_charset/U007D_05.png"
+      ],
+      "~": [
+        "assets/animations_24x32/generated_full_charset/U007E_00.png",
+        "assets/animations_24x32/generated_full_charset/U007E_01.png",
+        "assets/animations_24x32/generated_full_charset/U007E_02.png",
+        "assets/animations_24x32/generated_full_charset/U007E_03.png",
+        "assets/animations_24x32/generated_full_charset/U007E_04.png",
+        "assets/animations_24x32/generated_full_charset/U007E_05.png"
+      ],
+      "£": [
+        "assets/animations_24x32/generated_full_charset/U00A3_00.png",
+        "assets/animations_24x32/generated_full_charset/U00A3_01.png",
+        "assets/animations_24x32/generated_full_charset/U00A3_02.png",
+        "assets/animations_24x32/generated_full_charset/U00A3_03.png",
+        "assets/animations_24x32/generated_full_charset/U00A3_04.png",
+        "assets/animations_24x32/generated_full_charset/U00A3_05.png"
+      ],
+      "°": [
+        "assets/animations_24x32/generated_full_charset/U00B0_00.png",
+        "assets/animations_24x32/generated_full_charset/U00B0_01.png",
+        "assets/animations_24x32/generated_full_charset/U00B0_02.png",
+        "assets/animations_24x32/generated_full_charset/U00B0_03.png",
+        "assets/animations_24x32/generated_full_charset/U00B0_04.png",
+        "assets/animations_24x32/generated_full_charset/U00B0_05.png"
+      ],
+      "×": [
+        "assets/animations_24x32/generated_full_charset/U00D7_00.png",
+        "assets/animations_24x32/generated_full_charset/U00D7_01.png",
+        "assets/animations_24x32/generated_full_charset/U00D7_02.png",
+        "assets/animations_24x32/generated_full_charset/U00D7_03.png",
+        "assets/animations_24x32/generated_full_charset/U00D7_04.png",
+        "assets/animations_24x32/generated_full_charset/U00D7_05.png"
+      ],
+      "÷": [
+        "assets/animations_24x32/generated_full_charset/U00F7_00.png",
+        "assets/animations_24x32/generated_full_charset/U00F7_01.png",
+        "assets/animations_24x32/generated_full_charset/U00F7_02.png",
+        "assets/animations_24x32/generated_full_charset/U00F7_03.png",
+        "assets/animations_24x32/generated_full_charset/U00F7_04.png",
+        "assets/animations_24x32/generated_full_charset/U00F7_05.png"
+      ],
+      "ā": [
+        "assets/animations_24x32/generated_full_charset/U0101_00.png",
+        "assets/animations_24x32/generated_full_charset/U0101_01.png",
+        "assets/animations_24x32/generated_full_charset/U0101_02.png",
+        "assets/animations_24x32/generated_full_charset/U0101_03.png",
+        "assets/animations_24x32/generated_full_charset/U0101_04.png",
+        "assets/animations_24x32/generated_full_charset/U0101_05.png"
+      ],
+      "č": [
+        "assets/animations_24x32/generated_full_charset/U010D_00.png",
+        "assets/animations_24x32/generated_full_charset/U010D_01.png",
+        "assets/animations_24x32/generated_full_charset/U010D_02.png",
+        "assets/animations_24x32/generated_full_charset/U010D_03.png",
+        "assets/animations_24x32/generated_full_charset/U010D_04.png",
+        "assets/animations_24x32/generated_full_charset/U010D_05.png"
+      ],
+      "ē": [
+        "assets/animations_24x32/generated_full_charset/U0113_00.png",
+        "assets/animations_24x32/generated_full_charset/U0113_01.png",
+        "assets/animations_24x32/generated_full_charset/U0113_02.png",
+        "assets/animations_24x32/generated_full_charset/U0113_03.png",
+        "assets/animations_24x32/generated_full_charset/U0113_04.png",
+        "assets/animations_24x32/generated_full_charset/U0113_05.png"
+      ],
+      "ģ": [
+        "assets/animations_24x32/generated_full_charset/U0123_00.png",
+        "assets/animations_24x32/generated_full_charset/U0123_01.png",
+        "assets/animations_24x32/generated_full_charset/U0123_02.png",
+        "assets/animations_24x32/generated_full_charset/U0123_03.png",
+        "assets/animations_24x32/generated_full_charset/U0123_04.png",
+        "assets/animations_24x32/generated_full_charset/U0123_05.png"
+      ],
+      "ī": [
+        "assets/animations_24x32/generated_full_charset/U012B_00.png",
+        "assets/animations_24x32/generated_full_charset/U012B_01.png",
+        "assets/animations_24x32/generated_full_charset/U012B_02.png",
+        "assets/animations_24x32/generated_full_charset/U012B_03.png",
+        "assets/animations_24x32/generated_full_charset/U012B_04.png",
+        "assets/animations_24x32/generated_full_charset/U012B_05.png"
+      ],
+      "ķ": [
+        "assets/animations_24x32/generated_full_charset/U0137_00.png",
+        "assets/animations_24x32/generated_full_charset/U0137_01.png",
+        "assets/animations_24x32/generated_full_charset/U0137_02.png",
+        "assets/animations_24x32/generated_full_charset/U0137_03.png",
+        "assets/animations_24x32/generated_full_charset/U0137_04.png",
+        "assets/animations_24x32/generated_full_charset/U0137_05.png"
+      ],
+      "ļ": [
+        "assets/animations_24x32/generated_full_charset/U013C_00.png",
+        "assets/animations_24x32/generated_full_charset/U013C_01.png",
+        "assets/animations_24x32/generated_full_charset/U013C_02.png",
+        "assets/animations_24x32/generated_full_charset/U013C_03.png",
+        "assets/animations_24x32/generated_full_charset/U013C_04.png",
+        "assets/animations_24x32/generated_full_charset/U013C_05.png"
+      ],
+      "ņ": [
+        "assets/animations_24x32/generated_full_charset/U0146_00.png",
+        "assets/animations_24x32/generated_full_charset/U0146_01.png",
+        "assets/animations_24x32/generated_full_charset/U0146_02.png",
+        "assets/animations_24x32/generated_full_charset/U0146_03.png",
+        "assets/animations_24x32/generated_full_charset/U0146_04.png",
+        "assets/animations_24x32/generated_full_charset/U0146_05.png"
+      ],
+      "š": [
+        "assets/animations_24x32/generated_full_charset/U0161_00.png",
+        "assets/animations_24x32/generated_full_charset/U0161_01.png",
+        "assets/animations_24x32/generated_full_charset/U0161_02.png",
+        "assets/animations_24x32/generated_full_charset/U0161_03.png",
+        "assets/animations_24x32/generated_full_charset/U0161_04.png",
+        "assets/animations_24x32/generated_full_charset/U0161_05.png"
+      ],
+      "ū": [
+        "assets/animations_24x32/generated_full_charset/U016B_00.png",
+        "assets/animations_24x32/generated_full_charset/U016B_01.png",
+        "assets/animations_24x32/generated_full_charset/U016B_02.png",
+        "assets/animations_24x32/generated_full_charset/U016B_03.png",
+        "assets/animations_24x32/generated_full_charset/U016B_04.png",
+        "assets/animations_24x32/generated_full_charset/U016B_05.png"
+      ],
+      "ž": [
+        "assets/animations_24x32/generated_full_charset/U017E_00.png",
+        "assets/animations_24x32/generated_full_charset/U017E_01.png",
+        "assets/animations_24x32/generated_full_charset/U017E_02.png",
+        "assets/animations_24x32/generated_full_charset/U017E_03.png",
+        "assets/animations_24x32/generated_full_charset/U017E_04.png",
+        "assets/animations_24x32/generated_full_charset/U017E_05.png"
+      ],
+      "–": [
+        "assets/animations_24x32/generated_full_charset/U2013_00.png",
+        "assets/animations_24x32/generated_full_charset/U2013_01.png",
+        "assets/animations_24x32/generated_full_charset/U2013_02.png",
+        "assets/animations_24x32/generated_full_charset/U2013_03.png",
+        "assets/animations_24x32/generated_full_charset/U2013_04.png",
+        "assets/animations_24x32/generated_full_charset/U2013_05.png"
+      ],
+      "—": [
+        "assets/animations_24x32/generated_full_charset/U2014_00.png",
+        "assets/animations_24x32/generated_full_charset/U2014_01.png",
+        "assets/animations_24x32/generated_full_charset/U2014_02.png",
+        "assets/animations_24x32/generated_full_charset/U2014_03.png",
+        "assets/animations_24x32/generated_full_charset/U2014_04.png",
+        "assets/animations_24x32/generated_full_charset/U2014_05.png"
+      ],
+      "€": [
+        "assets/animations_24x32/generated_full_charset/U20AC_00.png",
+        "assets/animations_24x32/generated_full_charset/U20AC_01.png",
+        "assets/animations_24x32/generated_full_charset/U20AC_02.png",
+        "assets/animations_24x32/generated_full_charset/U20AC_03.png",
+        "assets/animations_24x32/generated_full_charset/U20AC_04.png",
+        "assets/animations_24x32/generated_full_charset/U20AC_05.png"
+      ]
+    }
+  },
+  "board_background": "assets/board/board_bg_320x240.png",
+  "letter_color_rgb": [
+    255,
+    170,
+    0
+  ],
+  "header_color": "cream / unchanged",
+  "notes": [
+    "Flip letters recolored to brand orange RGB(255,170,0).",
+    "JAUNGAUJA header kept cream.",
+    "Refined diacritics preserved."
+  ],
+  "visual_style": {
+    "font_used_for_rasterisation": "Swis721_Cn_BT_Bold_LV_PATCHED.ttf",
+    "font_included_in_zip": false,
+    "letters": "anti-aliased rasterisation from patched Latvian font",
+    "baseline": {
+      "high_res_font_size": 152,
+      "high_res_baseline_y": 179,
+      "top_min": 16,
+      "bottom_max": 231
+    },
+    "seam": "1px visible split-flap seam",
+    "simulator": "user uploaded simulator_landscape.py baseline retained",
+    "header": "inverted header: black panel, cream text, cream border",
+    "character_set_fix": "Added Y tile and animation assets for SAFE JOURNEY.",
+    "character_set": {
+      "coverage": "Printable ASCII 32-126 plus Latvian letters and common symbols",
+      "added_count": 75,
+      "added_characters": "!\"#$%&'()*+,;<=>?@QWX[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~£°×÷āčēģīķļņšūž–—€",
+      "still_missing": "",
+      "font_file_included": false
+    }
+  }
+}
